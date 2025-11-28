@@ -1,0 +1,17 @@
+header{
+    background-color: aqua;
+    color: aliceblue;
+    padding: 20px;
+}
+footer{
+    background-color: aqua;
+    color: aliceblue;
+    padding: 20px;
+}
+h1,h2{
+    color:skyblue
+}
+section{
+    background-color: white;
+    color: black;
+}
